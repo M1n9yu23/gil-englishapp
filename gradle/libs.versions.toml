@@ -51,7 +51,7 @@ androidxTestUiautomator = "2.4.0"
 
 spotless = "8.11.0"
 ktlint = "1.8.0"
-composeRules = "0.6.8"
+composeRules = "0.6.10"
 
 [libraries]
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
